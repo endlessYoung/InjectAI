@@ -51,8 +51,8 @@ const translations = {
     'featured-research.view-all': 'View all',
 
     // Home - Experiments
-    'experiments.title': 'Experiments',
-    'experiments.subtitle': 'Continuous research logs',
+    'home-experiments.title': 'Experiments',
+    'home-experiments.subtitle': 'Continuous research logs',
 
     // Home - Open Source
     'open-source.title': 'Open Source',
@@ -164,8 +164,8 @@ const translations = {
     'featured-research.view-all': '查看全部',
 
     // Home - Experiments
-    'experiments.title': '实验',
-    'experiments.subtitle': '持续研究日志',
+    'home-experiments.title': '实验',
+    'home-experiments.subtitle': '持续研究日志',
 
     // Home - Open Source
     'open-source.title': '开源项目',
