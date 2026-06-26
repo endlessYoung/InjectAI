@@ -1,0 +1,44 @@
+---
+title: RAG Pipeline Design for Production
+description: Lessons learned from building and scaling RAG pipelines in production environments.
+date: 2026-05-10
+tags: [RAG, Architecture, Production]
+category: AI Engineering
+readingTime: 18
+published: true
+---
+
+## Introduction
+
+Retrieval-Augmented Generation (RAG) has become a cornerstone of production AI systems. This article shares practical lessons from building RAG pipelines at scale.
+
+## Pipeline Components
+
+### Chunking Strategy
+
+Document chunking significantly impacts retrieval quality:
+
+- **Semantic Chunking**: Split at natural boundaries
+- **Overlapping Chunks**: Maintain context across chunks
+- **Chunk Size**: Balance between specificity and context
+
+### Embedding Selection
+
+Choose embeddings based on your use case:
+
+- Dense embeddings for semantic similarity
+- Sparse embeddings for keyword matching
+- Hybrid approaches for optimal results
+
+### Retrieval Optimization
+
+- Hybrid search (dense + sparse)
+- Re-ranking for precision
+- Filtering for relevance
+
+## Production Considerations
+
+- Latency optimization
+- Cache strategies
+- Monitoring and observability
+- A/B testing frameworks

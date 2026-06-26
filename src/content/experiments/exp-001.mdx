@@ -1,0 +1,30 @@
+---
+title: Context Window Optimization
+description: Exploring optimal context window sizes for code generation tasks across different LLM providers.
+date: 2026-01-15
+status: completed
+tags: [LLM, Context Engineering]
+experimentNumber: 1
+---
+
+## Background
+
+Understanding the relationship between context window size and code generation quality is essential for building cost-effective LLM applications.
+
+## Hypothesis
+
+Larger context windows improve code generation quality up to a threshold, beyond which diminishing returns set in while costs continue to increase linearly.
+
+## Methodology
+
+- Tested context sizes: 2K, 4K, 8K, 16K, 32K tokens
+- Metrics: Code correctness, relevance, token efficiency
+- Models: GPT-4, Claude, Llama 3
+
+## Results
+
+Optimal context window sizes vary by task complexity, with most tasks showing diminishing returns beyond 8K tokens.
+
+## Conclusion
+
+Use the smallest context window that achieves acceptable quality for your specific use case.
